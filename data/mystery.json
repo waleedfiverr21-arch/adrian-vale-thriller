@@ -1,0 +1,43 @@
+{
+  "title": "The Missing Minute",
+  "premise": "A locked station office. A missing envelope. A short power cut. Three people say they were in the hall, and one account does not fit the evidence. Read the notes, inspect each exhibit, then decide which witness needs a second question.",
+  "evidence": [
+    {
+      "id": "timeline",
+      "label": "THE TIMELINE",
+      "type": "Station incident log",
+      "text": "The mains supply failed at 21:10 and was restored at 21:16. The office envelope was reported missing at 21:17. No one entered or left through the main entrance during the power cut."
+    },
+    {
+      "id": "maintenance",
+      "label": "THE SYSTEM NOTE",
+      "type": "Maintenance record",
+      "text": "The main-hall announcement system runs on mains electricity only. It has no battery backup and was silent throughout the outage. The illuminated exit signs and east stairwell lights have independent battery backups."
+    },
+    {
+      "id": "photograph",
+      "label": "THE PHOTOGRAPH",
+      "type": "Phone image, recorded at 21:14",
+      "text": "A phone photograph shows the main-hall wall clock stopped at 21:10. The east stairwell is visible in the background: its exit sign and emergency lamps are lit, and the passage is open."
+    }
+  ],
+  "witnesses": [
+    {
+      "id": "rhea",
+      "name": "Rhea",
+      "statement": "At 21:13, I heard the main-hall speakers announce the next departure. I was standing beneath the clock."
+    },
+    {
+      "id": "cal",
+      "name": "Cal",
+      "statement": "At 21:14, the wall clock still read 21:10. I checked the time on my phone and waited by the seats."
+    },
+    {
+      "id": "jonah",
+      "name": "Jonah",
+      "statement": "I used the east stairwell at 21:12. The emergency lights were on, so I could see where I was going."
+    }
+  ],
+  "answer": "rhea",
+  "explanation": "Rhea describes a main-hall announcement at 21:13. The log places that time inside the power cut, and the maintenance note says the announcement system has no battery backup. Her account conflicts with the evidence. Cal’s stopped clock and Jonah’s illuminated stairwell both fit the photograph. This identifies an inconsistency, not proof of who took the envelope. A good investigator asks the next question."
+}
